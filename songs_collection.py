@@ -1,1 +1,1 @@
-<html><body>Found some awesome snack-themed songs! Let's compile them for the virtual exchange.</body></html>
+<html><body>Search results: <ul><li>Song1</li><li>Song2</li></ul></body></html>
